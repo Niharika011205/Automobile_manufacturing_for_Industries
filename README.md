@@ -288,18 +288,4 @@ Images/
 
 ---
 
-# 👩‍💻 Author
-
-**Sadiya Parvin**
-
-B.Tech Computer Science Engineering
-
-SRM University AP
-
-GitHub: https://github.com/<your-username>
-
-LinkedIn: https://linkedin.com/in/<your-profile>
-
----
-
 ## ⭐ If you found this project useful, consider giving it a Star!
